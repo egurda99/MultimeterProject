@@ -20,7 +20,8 @@ namespace _project.Scripts.DI
 
         private void BindSwitcherSystem()
         {
-            Container.BindInterfacesAndSelfTo<SwitcherSystem>().AsSingle().WithArguments(_helper.SwitcherAngleHolders);
+            Container.BindInterfacesAndSelfTo<SwitcherSystem>().AsSingle()
+                .WithArguments(_helper.SwitcherModeAnglesConfig);
 
             Container.BindInterfacesAndSelfTo<SwitcherAdapter>().AsSingle().WithArguments(_helper.SwitcherView);
         }

@@ -827,17 +827,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20943e44905140508524b8d16c3d2197, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _switcherAngleHolders:
-  - _switcherMode: 0
-    _angle: 0
-  - _switcherMode: 1
-    _angle: 40
-  - _switcherMode: 4
-    _angle: 135
-  - _switcherMode: 2
-    _angle: 230
-  - _switcherMode: 3
-    _angle: 320
+  _switcherModeAnglesConfig: {fileID: 11400000, guid: 89654cf2a416c6e47aa7a57b6d7737f3, type: 2}
   _switcherView: {fileID: 1334872742}
   _multimeterConfig: {fileID: 11400000, guid: 506291ffd727222449f42d0a80cfed40, type: 2}
   _multimeterView: {fileID: 319795893}

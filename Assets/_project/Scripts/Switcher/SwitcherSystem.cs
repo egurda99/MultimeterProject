@@ -15,10 +15,10 @@ namespace MultiTimerProject
 
         public event Action<SwitcherMode, float> OnModeChanged;
 
-        public SwitcherSystem(SwitcherAngleHolder[] holders, MultimeterSystem multimeterSystem)
+        public SwitcherSystem(SwitcherModeAnglesConfig config, MultimeterSystem multimeterSystem)
         {
             _multimeterSystem = multimeterSystem;
-            _holders = holders;
+            _holders = config.SwitcherAngleHolders;
             _currentIndex = 0;
         }
 
